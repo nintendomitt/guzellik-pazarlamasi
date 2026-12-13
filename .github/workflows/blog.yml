@@ -1,0 +1,49 @@
+name: Blog yayını
+
+# Her sabah 09:00'da (İstanbul, UTC+3) tarihi gelmiş yazıları yayınlar.
+# _blog/ altına push edilince ve elle (Run workflow) de çalışır.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_blog/**"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: blog-yayini
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sayfaları üret
+        run: python3 _blog/yayinla.py
+
+      - name: Değişiklik varsa commit'le ve gönder
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Değişiklik yok."
+            echo "degisti=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A blog sitemap.xml robots.txt
+          git commit -m "Blog: $(TZ=Europe/Istanbul date +%Y-%m-%d)"
+          git push
+          echo "degisti=1" >> "$GITHUB_OUTPUT"
+
+      - name: Pages yapısını tetikle
+        if: steps.commit.outputs.degisti == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages yapısı tetiklenemedi; push ile kendiliğinden başlar."

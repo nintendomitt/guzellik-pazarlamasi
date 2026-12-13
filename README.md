@@ -7,3 +7,10 @@ Statik HTML, GitHub Pages'te yayında. Alan adı bağlanınca `CNAME` dosyası e
 - `ayar.js`: kayıtların gideceği yerler (Apps Script adresi, Kit form numarası)
 - `kvkk/`: aydınlatma metni
 - `_apps-script/Kod.gs`: formu "Güzellik Pazarlaması — Üyeler" tablosuna yazan betik (Pages'te yayınlanmaz)
+
+## Blog
+- Yazılar `_blog/yazilar/<slug>.md`; sıra, yazım yönü ve takvim `_blog/KUYRUK.md`'de (ikisi de yayınlanmaz).
+- `.github/workflows/blog.yml` her sabah 09:00'da (İstanbul) `_blog/yayinla.py`'yi çalıştırır: tarihi gelen yazıyı `blog/<slug>/` sayfasına çevirir, `blog/index.html`, `blog/rss.xml`, `sitemap.xml` ve `robots.txt`'yi yeniler, commit'ler, Pages'i yeniden kurar. `_blog/` altına push edilince ve Actions sekmesinden elle de çalışır.
+- Yerel önizleme: `python3 _blog/yayinla.py --hepsi` (tarihi gelmeyenler dahil). Commit'ten önce bayraksız çalıştırın.
+- Ana sayfada bloga bağlantı yok (bilerek). Blog sayfalarında ve aydınlatma metninde var.
+- Her sayfanın en altında "Saturday Online projesidir" satırı ve saturdayonline.co bağlantısı var.
