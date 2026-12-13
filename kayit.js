@@ -31,16 +31,6 @@
       });
   }
 
-  function kitGonder(veri) {
-    if (!ayar.kitFormNo) return Promise.resolve();
-    var g = new URLSearchParams();
-    g.append("email_address", veri.eposta);
-    g.append("first_name", veri.ad);
-    g.append("fields[isletme_turu]", veri.isletme_turu);
-    return fetch("https://app.kit.com/forms/" + encodeURIComponent(ayar.kitFormNo) + "/subscriptions",
-      { method: "POST", mode: "no-cors", body: g }).catch(function () {});
-  }
-
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     hata.textContent = "";
@@ -57,7 +47,7 @@
     };
 
     buton.disabled = true; yazi.textContent = "Gönderiliyor…";
-    Promise.all([sheetsGonder(veri), kitGonder(veri)]).then(function () {
+    sheetsGonder(veri).then(function () {
       document.getElementById("form-alani").hidden = true;
       document.getElementById("tamam-eposta").textContent = veri.eposta;
       var t = document.getElementById("tamam-alani"); t.hidden = false;

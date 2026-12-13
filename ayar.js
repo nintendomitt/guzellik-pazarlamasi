@@ -1,8 +1,6 @@
-// Kayıtların gideceği yerler. Boş kalan atlanır.
+// Kayıtların gideceği adres. Boşsa form kayıt alamaz.
 window.GP_AYAR = {
-  // Google Apps Script web uygulaması adresi (…/exec). Kayıtları "Güzellik Pazarlaması — Üyeler" tablosuna yazar.
-  sheetsAdresi: "",
-  // Kit formunun numarası (Kit → Grow → Landing Pages & Forms → form → adres çubuğundaki sayı).
-  // Doluysa kayıt Kit'e de gider; planı Kit formunun "incentive" e-postası gönderir.
-  kitFormNo: ""
+  // Google Apps Script web uygulaması adresi (…/exec). Kaydı "Güzellik Pazarlaması — Üyeler" tablosuna yazar
+  // ve e-posta onayı verenleri Brevo listesine ekler (_apps-script/Kod.gs). Planı Brevo otomasyonu gönderir.
+  sheetsAdresi: ""
 };
