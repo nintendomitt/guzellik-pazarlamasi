@@ -134,9 +134,10 @@ section{padding:96px 0;border-top:1px solid var(--cizgi)}
 .once li{color:var(--gri)}
 .once li::before{content:"✕";background:#3a3637;color:#fff}
 .once .durum-ust img{filter:grayscale(1);opacity:.45}
-.sonra{background:#000;color:#fff}
-.sonra .etiket{color:#FF5A36}
-.sonra li::before{content:"✓";background:var(--gradyan);color:#fff}
+.sonra{background:linear-gradient(145deg,#FF5A36 0%,#E3262E 50%,#A31C2B 100%);color:#fff}
+.sonra .etiket{color:#fff;opacity:.85}
+.sonra .durum-ust img{filter:brightness(0) invert(1)}
+.sonra li::before{content:"✓";background:#fff;color:#E3262E}
 
 /* son çağrı */
 .son{text-align:center}
