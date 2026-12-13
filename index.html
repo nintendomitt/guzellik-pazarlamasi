@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Güzellik İşletmenizi 30 Günde Aylık 100.000 TL+ Kazanç Yaratacak ÜCRETSİZ Plan · Güzellik Pazarlaması</title>
+<meta name="description" content="Salon, estetik merkezi ve klinik sahipleri için gün gün yazılmış ücretsiz 30 günlük plan: paket ve fiyat, Instagram vitrini, randevu getiren mesajlar, eski müşteriyi geri getirme.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Güzellik İşletmenizi 30 Günde Aylık 100.000 TL+ Kazanç Yaratacak ÜCRETSİZ Plan">
+<meta property="og:description" content="Salon, estetik merkezi ve klinik sahipleri için gün gün yazılmış ücretsiz 30 günlük plan.">
+<meta property="og:image" content="https://nintendomitt.github.io/guzellik-pazarlamasi/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="img/ikon.svg">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="./" aria-label="Güzellik Pazarlaması ana sayfa"><img src="img/ikon.svg" alt=""><span>Güzellik <em>Pazarlaması</em></span></a>
+    <a class="ust-buton" href="#kayit">Planı ücretsiz alın</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="kap">
+    <div>
+      <div class="etiket">Salon, estetik merkezi ve klinik sahipleri için</div>
+      <h1>Güzellik İşletmenizi <em>30 Günde</em> Aylık <span class="vurgu">100.000 TL+</span> Kazanç Yaratacak ÜCRETSİZ Plan</h1>
+      <p class="alt">Gün gün ne yapacağınızın yazdığı 30 günlük plan. Formu doldurun, plan birkaç dakika içinde e-postanızda olsun.</p>
+      <ul class="maddeler">
+        <li>Ana hizmetinizi indirimsiz satılan bir pakete çevirin</li>
+        <li>Instagram profilinizi randevu getiren bir vitrine dönüştürün</li>
+        <li>DM ve WhatsApp'a gelen soruyu randevuya bağlayın</li>
+        <li>Eski müşterilerinizi geri çağırın</li>
+      </ul>
+    </div>
+
+    <div class="kart" id="kayit">
+      <div id="form-alani">
+        <h2>Planı e-postanıza gönderelim</h2>
+        <p class="not">Ücretsiz. Kredi kartı yok, satış araması yok.</p>
+        <form id="kayit-formu" novalidate>
+          <label>Adınız
+            <input type="text" name="ad" autocomplete="given-name" required maxlength="80">
+          </label>
+          <label>E-posta adresiniz
+            <input type="email" name="eposta" autocomplete="email" inputmode="email" required maxlength="120">
+          </label>
+          <label>İşletme türünüz
+            <select name="isletme_turu" required>
+              <option value="" selected disabled>Seçin</option>
+              <option>Güzellik salonu</option>
+              <option>Estetik merkezi</option>
+              <option>Klinik</option>
+              <option>Diğer</option>
+            </select>
+          </label>
+          <label>Şu an en büyük derdiniz
+            <select name="dert" required>
+              <option value="" selected disabled>Seçin</option>
+              <option>Yeni müşteri bulmak</option>
+              <option>Sosyal medya ve içerik</option>
+              <option>Fiyatlandırma ve premium konumlanma</option>
+              <option>Müşteriyi geri getirmek</option>
+              <option>Reklam bütçesini verimli kullanmak</option>
+            </select>
+          </label>
+          <details>
+            <summary>İşletmenizi tanıtın (isteğe bağlı)</summary>
+            <div class="ic">
+              <label>İşletmenizin adı<input type="text" name="isletme_adi" maxlength="120"></label>
+              <label>Şehir<input type="text" name="sehir" autocomplete="address-level2" maxlength="60"></label>
+              <label>Instagram hesabınız<input type="text" name="instagram" placeholder="@" maxlength="60"></label>
+            </div>
+          </details>
+          <label class="gizli" aria-hidden="true">Web siteniz<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          <label class="onay"><input type="checkbox" name="aydinlatma_onay" required><span><a href="kvkk/" target="_blank">Aydınlatma Metni</a>'ni okudum.</span></label>
+          <label class="onay"><input type="checkbox" name="ileti_onay" required><span>Plan, Güzellik Pazarlaması bülteni, canlı yayın ve etkinlik duyuruları için e-posta almayı kabul ediyorum. İstediğim zaman tek tıkla ayrılabilirim.</span></label>
+          <p class="hata" id="hata" role="alert"></p>
+          <button class="buton" type="submit"><span class="nokta"></span><span id="buton-yazi">Planı ücretsiz gönder</span></button>
+        </form>
+      </div>
+      <div id="tamam-alani" class="tamam" hidden>
+        <img src="img/ikon.svg" alt="">
+        <h2>Kaydınız tamam.</h2>
+        <p>Plan birkaç dakika içinde <strong id="tamam-eposta"></strong> adresine geliyor. Gelen kutunuzda göremezseniz Spam ya da Promosyonlar klasörüne bakın.</p>
+        <p class="not">Her hafta da bültenimiz gelecek: tek bir taktik, kısa ve uygulanabilir.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="kap">
+    <div class="baslik">
+      <div class="cizgi"></div>
+      <h2>100.000 TL <em>nereden</em> geliyor?</h2>
+      <p>Sihir yok, basit bir hesap. Plan, bu hesabın her parçasını büyütmek için yazıldı.</p>
+    </div>
+    <div class="hesap" aria-label="Örnek hesap: 2.500 TL çarpı ayda 40 randevu eşittir 100.000 TL">
+      <div>2.500 TL<small>bir paketin fiyatı</small></div>
+      <div class="x">×</div>
+      <div>40 randevu<small>haftada 10, ayda 40</small></div>
+      <div class="x">=</div>
+      <div class="sonuc"><b>100.000 TL</b><small>aylık ciro</small></div>
+    </div>
+    <p class="dipnot">Bu bir örnek hesaptır, sonuç garantisi değildir. Planın ilk gününde kendi paket fiyatınızla ve bugünkü randevu sayınızla aynı hesabı yaparsınız; 30 gün boyunca hangi sayıyı büyüttüğünüzü görürsünüz.</p>
+  </div>
+</section>
+
+<section>
+  <div class="kap">
+    <div class="baslik">
+      <div class="cizgi"></div>
+      <h2>Planın içinde: <em>dört hafta</em>, dört iş</h2>
+      <p>Her gün tek bir görev. Ajans, büyük reklam bütçesi ya da yeni ekipman gerekmez.</p>
+    </div>
+    <div class="haftalar">
+      <div class="hafta"><div class="no">1</div><div class="etiket">1–7. gün · Teklif</div><h3>Fiyat listesini değil, paketi satın</h3><p>Ana hizmetinizi indirime düşmeden satılan bir pakete çevirirsiniz. Fiyat sorulduğunda ne diyeceğiniz yazılı.</p></div>
+      <div class="hafta"><div class="no">2</div><div class="etiket">8–14. gün · Vitrin</div><h3>Profiliniz randevu sayfası olsun</h3><p>Biyografi, öne çıkanlar ve ilk dokuz gönderi. Her gün ne paylaşacağınız hazır.</p></div>
+      <div class="hafta"><div class="no">3</div><div class="etiket">15–21. gün · Randevu</div><h3>Gelen soruyu randevuya bağlayın</h3><p>DM ve WhatsApp için hazır mesaj kalıpları: fiyat soranlara yanıt, kararsıza takip, randevu hatırlatma.</p></div>
+      <div class="hafta"><div class="no">4</div><div class="etiket">22–30. gün · Geri dönüş</div><h3>Eski müşteri en ucuz yeni müşteridir</h3><p>Rehberinizdeki müşterileri geri çağırma mesajı ve memnun müşteriden tavsiye isteme düzeni.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kap">
+    <div class="baslik">
+      <div class="cizgi"></div>
+      <h2>Kayıt olunca <em>neler</em> gelir?</h2>
+    </div>
+    <div class="ikili">
+      <div class="liste">
+        <h3>Hemen</h3>
+        <ul>
+          <li>30 günlük plan, e-postanızda</li>
+          <li>Paket fiyatı hesaplama tablosu</li>
+          <li>Hazır DM ve WhatsApp mesaj kalıpları</li>
+        </ul>
+      </div>
+      <div class="liste">
+        <h3>Her hafta</h3>
+        <ul>
+          <li>Güzellik Pazarlaması bülteni: o hafta uygulanabilecek tek bir müşteri bulma taktiği</li>
+          <li>Story ve gönderi şablonları, özel gün kampanya fikirleri</li>
+          <li>Canlı yayınlarda incelenen salon ve klinik reklamlarından çıkan dersler</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kap">
+    <div class="baslik">
+      <div class="cizgi"></div>
+      <h2>Kimin <em>için?</em></h2>
+    </div>
+    <div class="ikili">
+      <div class="liste koyu">
+        <h3>Sizin için, eğer</h3>
+        <ul>
+          <li>Salon, estetik merkezi ya da klinik sahibiyseniz</li>
+          <li>İşletmenizi indirimle değil, güvenle büyütmek istiyorsanız</li>
+          <li>Günde yarım saatinizi buna ayırabiliyorsanız</li>
+        </ul>
+      </div>
+      <div class="liste">
+        <h3>Sizin için değil, eğer</h3>
+        <ul>
+          <li>Her ay "yüzde 50 indirim" kampanyasıyla müşteri toplamak istiyorsanız</li>
+          <li>Hiçbir şey yapmadan sonuç bekliyorsanız</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kap">
+    <div class="kim">
+      <img src="img/ikon.svg" alt="">
+      <div>
+        <div class="etiket">Planı kim hazırladı?</div>
+        <h2 class="serif" style="font-size:34px;margin:10px 0 14px">Mithat Mıdık</h2>
+        <p>Saturday Online'ın kurucusuyum. Ajansımda güzellik salonları, estetik merkezleri ve kliniklerle çalışıyorum.</p>
+        <p>Bu planı o işlerde gerçekten uyguladığımız adımlardan derledim. Burada vaat değil, kanıt paylaşacağız: işe yarayanı da yaramayanı da.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kap sss">
+    <div class="baslik">
+      <div class="cizgi"></div>
+      <h2>Sık <em>sorulanlar</em></h2>
+    </div>
+    <details><summary>Gerçekten ücretsiz mi?</summary><p>Evet. Plan ve haftalık bülten ücretsiz. Kredi kartı istemiyoruz, sizi satış için aramıyoruz.</p></details>
+    <details><summary>Plan ne zaman gelir?</summary><p>Formu gönderdikten birkaç dakika sonra. Gelen kutunuzda göremezseniz Spam ya da Promosyonlar klasörüne bakın.</p></details>
+    <details><summary>Küçük bir salonum, bana uyar mı?</summary><p>Uyar. Plan tek kişilik salonlar düşünülerek yazıldı; reklam bütçesi ya da ekip gerektirmeyen adımlarla başlar.</p></details>
+    <details><summary>Bültenden nasıl ayrılırım?</summary><p>Her e-postanın altındaki "abonelikten çık" bağlantısıyla, tek tıkla.</p></details>
+    <details><summary>Bilgilerim ne için kullanılıyor?</summary><p>Yalnız planı ve bülteni göndermek, içeriği işletme türünüze göre seçmek için. Ayrıntısı <a href="kvkk/">Aydınlatma Metni</a>'nde.</p></details>
+  </div>
+</section>
+
+<section class="son">
+  <div class="kap">
+    <div class="cizgi"></div>
+    <h2>30 gün sonra işletmeniz <em>nerede</em> olsun?</h2>
+    <a class="buton" href="#kayit"><span class="nokta"></span>Planı ücretsiz alın</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap">
+    <a class="logo" href="./"><img src="img/ikon.svg" alt="" style="width:34px"><span style="font-size:17px">Güzellik <em style="font-size:19px">Pazarlaması</em></span></a>
+    <nav><a href="kvkk/">Aydınlatma Metni</a><a href="mailto:hello@saturdayonline.co">hello@saturdayonline.co</a></nav>
+    <div>© 2026 Güzellik Pazarlaması · Mithatcan Mıdık</div>
+  </div>
+</footer>
+
+<script src="ayar.js"></script>
+<script src="kayit.js"></script>
+</body>
+</html>
