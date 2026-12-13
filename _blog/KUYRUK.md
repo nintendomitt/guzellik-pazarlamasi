@@ -8,6 +8,7 @@ Bu klasör sitede yayınlanmaz (alt çizgiyle başlayan klasörleri GitHub Pages
 - `_blog/` altına push edilince Action hemen de çalışır; tarihi bugün ya da geçmişse yazı o an çıkar.
 - Elle çalıştırmak: GitHub'da Actions → "Blog yayını" → Run workflow. Yerelde önizleme: `python3 _blog/yayinla.py --hepsi` (sonra normal çalıştır, gelecek yazıları commit'leme).
 - Tarihi ileri alınan yazının sayfası bir sonraki çalışmada kaldırılır.
+- Yazım: Claude uygulamasındaki zamanlanmış görev "guzellik-pazarlamasi-blog-yazimi" pazartesi ve perşembe 10:00'da önümüzdeki 8 günün yazılmamış satırlarını yazar (en çok 3), Durum'u "yazıldı" yapar ve push eder. Bir yazıyı elle yazmak isterseniz dosyayı ekleyin, görev o satırı atlar.
 
 ## Yazım yönü
 - Okur: güzellik salonu, estetik merkezi, cilt bakım, kirpik-kaş, tırnak ve klinik sahibi. Zamanı yok, telefondan okur.
