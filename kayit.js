@@ -13,7 +13,6 @@
     if (!deger("ad")) return "Adınızı yazın.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(deger("eposta"))) return "Geçerli bir e-posta adresi yazın.";
     if (!deger("isletme_turu")) return "İşletme türünüzü seçin.";
-    if (!deger("dert")) return "En büyük derdinizi seçin.";
     if (!form.elements.aydinlatma_onay.checked) return "Aydınlatma Metni'ni okuduğunuzu onaylayın.";
     if (!form.elements.ileti_onay.checked) return "Planı e-postayla gönderebilmemiz için e-posta onayı gerekiyor.";
     return "";
@@ -38,7 +37,6 @@
     g.append("email_address", veri.eposta);
     g.append("first_name", veri.ad);
     g.append("fields[isletme_turu]", veri.isletme_turu);
-    g.append("fields[dert]", veri.dert);
     return fetch("https://app.kit.com/forms/" + encodeURIComponent(ayar.kitFormNo) + "/subscriptions",
       { method: "POST", mode: "no-cors", body: g }).catch(function () {});
   }
@@ -51,7 +49,7 @@
     if (sorun) { hata.textContent = sorun; return; }
 
     var veri = {
-      ad: deger("ad"), eposta: deger("eposta").toLowerCase(), isletme_turu: deger("isletme_turu"), dert: deger("dert"),
+      ad: deger("ad"), eposta: deger("eposta").toLowerCase(), isletme_turu: deger("isletme_turu"),
       isletme_adi: deger("isletme_adi"), sehir: deger("sehir"), instagram: deger("instagram"),
       aydinlatma_onay: deger("aydinlatma_onay"), ileti_onay: deger("ileti_onay"),
       kaynak: "site-30-gunluk-plan", utm_source: utm.get("utm_source") || "", utm_medium: utm.get("utm_medium") || "",
@@ -68,7 +66,7 @@
       hata.textContent = err && err.message === "eposta"
         ? "Bu e-posta adresi geçerli görünmüyor."
         : "Kayıt şu an alınamadı. Birazdan tekrar deneyin ya da hello@saturdayonline.co adresine yazın.";
-      buton.disabled = false; yazi.textContent = "Planı ücretsiz gönder";
+      buton.disabled = false; yazi.textContent = "Planı ÜCRETSİZ Al";
     });
   });
 })();

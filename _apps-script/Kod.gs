@@ -5,7 +5,7 @@
  * Tür: Web uygulaması · Yürüten: Ben · Erişim: Herkes → /exec adresini site/ayar.js'e yaz.
  */
 var SEKME = 'Kayıtlar';
-var SUTUNLAR = ['tarih','ad','eposta','isletme_turu','dert','isletme_adi','sehir','instagram',
+var SUTUNLAR = ['tarih','ad','eposta','isletme_turu','isletme_adi','sehir','instagram',
   'aydinlatma_onay','ileti_onay','kaynak','utm_source','utm_medium','utm_campaign','sayfa','referans'];
 
 function doPost(e) {
