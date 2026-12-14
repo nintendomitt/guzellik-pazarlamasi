@@ -3,7 +3,8 @@
  * Tablo: "Güzellik Pazarlaması — Üyeler", sekme "Kayıtlar".
  *
  * Kurulum (bir kez):
- * 1. Tabloda Uzantılar → Apps Script → bu kodu yapıştır → Kaydet.
+ * 1. Bağımsız proje (script.google.com, Saturday hesabı) "Güzellik Pazarlaması — Kayıt formu" → bu kodu yapıştır → Kaydet.
+ *    Tabloya TABLO_ID ile yazar (tabloya bağlı proje çoklu hesap hatası verdiği için).
  * 2. Sol menü Proje Ayarları (dişli) → Komut dosyası özellikleri → iki özellik ekle:
  *      BREVO_API_KEY   Brevo → SMTP & API → API keys → yeni anahtar (xkeysib-… ile başlar)
  *      BREVO_LISTE_NO  Brevo → Contacts → Lists → listenin numarası (ör. 3)
@@ -13,6 +14,7 @@
  *
  * Kod değişince: Dağıt → Dağıtımları yönet → kalem → Sürüm: Yeni sürüm (adres aynı kalır).
  */
+var TABLO_ID = '1eBHX3GX2Mm1nSdMDoI70B95eAvsw8PWIhUD0n5eXA40'; // Güzellik Pazarlaması — Üyeler
 var SEKME = 'Kayıtlar';
 var SUTUNLAR = ['tarih','ad','eposta','isletme_turu','isletme_adi','sehir','instagram',
   'aydinlatma_onay','ileti_onay','kaynak','utm_source','utm_medium','utm_campaign','sayfa','referans','brevo'];
@@ -31,7 +33,7 @@ function doPost(e) {
     // Brevo: yalnız e-posta onayı verenler listeye girer. Hata olsa da kayıt tabloya yazılır.
     d.brevo = d.ileti_onay === 'evet' ? brevoyaEkle(d) : 'onay yok';
 
-    var sekme = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SEKME);
+    var sekme = SpreadsheetApp.openById(TABLO_ID).getSheetByName(SEKME);
     var satir = SUTUNLAR.map(function (s) {
       if (s === 'tarih') return new Date();
       if (s === 'eposta' || s === 'brevo') return d[s];
@@ -87,4 +89,10 @@ function temiz(v) {
 
 function yanit(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Editörden bir kez çalıştırılır: tablo ve dış bağlantı izinlerini ister (dağıtım yetkisi çoklu hesapta açılmazsa).
+function yetkiVer() {
+  SpreadsheetApp.openById(TABLO_ID).getSheetByName(SEKME).getLastRow();
+  UrlFetchApp.fetch('https://api.brevo.com/v3/account', { muteHttpExceptions: true });
 }
