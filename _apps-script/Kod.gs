@@ -54,11 +54,11 @@ function brevoyaEkle(d) {
   var liste = Number(p.getProperty('BREVO_LISTE_NO'));
   if (!anahtar || !liste) return 'ayar yok';
 
-  var yalnizAd = { FIRSTNAME: temiz(d.ad) };
+  var yalnizAd = { FIRSTNAME: kisa(d.ad) };  // Brevo'ya ' öneki gitmesin (o yalnız tablo için)
   // Bu özellikler Brevo'da açıldıysa dolar (Contacts → Settings → Contact attributes); açılmadıysa yalnız ad gider.
   var ek = { ISLETME_TURU: d.isletme_turu, ISLETME_ADI: d.isletme_adi, SEHIR: d.sehir, INSTAGRAM: d.instagram };
   var tam = { FIRSTNAME: yalnizAd.FIRSTNAME };
-  Object.keys(ek).forEach(function (k) { if (ek[k]) tam[k] = temiz(ek[k]); });
+  Object.keys(ek).forEach(function (k) { if (ek[k]) tam[k] = kisa(ek[k]); });
 
   function gonder(oz) {
     return UrlFetchApp.fetch('https://api.brevo.com/v3/contacts', {
@@ -82,8 +82,9 @@ function brevoyaEkle(d) {
 function doGet() { return yanit({ ok: true, servis: 'guzellik-pazarlamasi-kayit' }); }
 
 // Tabloya formül olarak yazılmasın, çok uzun olmasın.
+function kisa(v) { return String(v == null ? '' : v).trim().slice(0, 300); }
 function temiz(v) {
-  v = String(v == null ? '' : v).trim().slice(0, 300);
+  v = kisa(v);
   return /^[=+\-@]/.test(v) ? "'" + v : v;
 }
 
