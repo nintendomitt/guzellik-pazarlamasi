@@ -689,5 +689,4 @@ Her gün:
 
 ---
 
-*Güzellik Pazarlaması bir Saturday Online projesidir. · guzellikpazarlamasi.com*
 *Bu plandaki rakamlar örnektir; sonuçlar işletmeden işletmeye değişir. Bu plan hukuki danışmanlık değildir.*

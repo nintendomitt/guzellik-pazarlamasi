@@ -255,7 +255,6 @@ def main():
     <div>© 2026 Güzellik Pazarlaması</div>
   </div>
 </footer>
-<div class="imza"><div class="kap">Güzellik Pazarlaması bir <a href="https://saturdayonline.co/" rel="noopener">Saturday Online</a> projesidir.</div></div>
 </body>
 </html>
 """
