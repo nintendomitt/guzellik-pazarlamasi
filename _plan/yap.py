@@ -233,6 +233,7 @@ def main():
 <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/stil.css">
 <style>{STIL}</style>
+<script src="/piksel.js" defer></script>
 </head>
 <body>
 <header>

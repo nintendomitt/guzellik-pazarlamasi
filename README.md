@@ -6,6 +6,7 @@ Statik HTML, GitHub Pages'te yayında. Alan adı bağlanınca `CNAME` dosyası e
 - `index.html`, `stil.css`, `kayit.js`: sayfa ve form
 - `ayar.js`: kayıtların gideceği yerler (Apps Script adresi; Apps Script tabloya ve Brevo listesine yazar)
 - `kvkk/`: aydınlatma metni
+- `piksel.js`: Meta pikseli (1700071381578051), yalnız çerez şeridinde "İzin ver" denirse yüklenir; form başarısında `CompleteRegistration`. Her sayfanın `<head>`'inde, blog ve plan şablonlarında da var
 - `_apps-script/Kod.gs`: formu "Güzellik Pazarlaması — Üyeler" tablosuna yazan betik (Pages'te yayınlanmaz)
 
 ## Blog

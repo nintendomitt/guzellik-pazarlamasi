@@ -52,6 +52,7 @@
       document.getElementById("tamam-eposta").textContent = veri.eposta;
       var t = document.getElementById("tamam-alani"); t.hidden = false;
       t.scrollIntoView({ behavior: "smooth", block: "center" });
+      if (window.gpOlay) gpOlay("CompleteRegistration", { content_name: "30 Günlük Plan" });
     }).catch(function (err) {
       hata.textContent = err && err.message === "eposta"
         ? "Bu e-posta adresi geçerli görünmüyor."

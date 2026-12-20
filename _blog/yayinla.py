@@ -190,6 +190,7 @@ def bas(baslik, aciklama, yol, ek_bas="", tur="website"):
 <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" type="application/rss+xml" title="{MARKA} blog" href="/blog/rss.xml">
 <link rel="stylesheet" href="/stil.css">
+<script src="/piksel.js" defer></script>
 {ek_bas}</head>
 <body>
 <header>
