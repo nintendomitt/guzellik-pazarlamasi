@@ -28,7 +28,7 @@ Bu klasör sitede yayınlanmaz (alt çizgiyle başlayan klasörleri GitHub Pages
 | 18 Ara 2026 | instagramda-paylasim-yapiyorum-ama-randevu-gelmiyor | Instagram'da paylaşım yapıyorum ama randevu gelmiyor: neden? | Emek var, sonuç yok | instagramdan randevu almak | yazıldı |
 | 22 Ara 2026 | bir-kez-gelip-bir-daha-gelmeyen-musteri | Bir kez gelip bir daha gelmeyen müşteri nasıl geri gelir? | Müşteri tek seferlik kalıyor | eski müşteriyi geri kazanmak | yazıldı |
 | 25 Ara 2026 | yilbasinda-hediye-ceki-satmak-mantikli-mi | Yılbaşında hediye çeki satmak mantıklı mı? | Sezonu kaçırma korkusu | güzellik salonu hediye çeki | yazıldı |
-| 29 Ara 2026 | guzellik-salonu-paket-fiyati-nasil-belirlenir | Paket fiyatı nasıl belirlenir, zarar etmeden? | Paketin kârı belirsiz | güzellik salonu paket fiyatı | sırada |
+| 29 Ara 2026 | guzellik-salonu-paket-fiyati-nasil-belirlenir | Paket fiyatı nasıl belirlenir, zarar etmeden? | Paketin kârı belirsiz | güzellik salonu paket fiyatı | yazıldı |
 | 1 Oca 2027 | ocak-ayinda-salonlar-neden-bosalir | Ocak ayında salonlar neden boşalır, bu yıl ne farklı yapılır? | Sezon sonrası durgunluk | ocak ayı salon kampanyası | sırada |
 | 5 Oca 2027 | randevuya-gelmeyen-musteri-kapora | Randevuya gelmeyen müşteri: kapora almalı mıyım? | Boş kalan saatler | randevuya gelmeyen müşteri kapora | sırada |
 | 8 Oca 2027 | dusunecegim-diyen-musteriye-ne-yazilir | "Düşüneceğim" diyen müşteriye ne yazılır? | Kararsız müşteri kayboluyor | müşteri takip mesajı örneği | sırada |
