@@ -29,7 +29,7 @@ Bu klasör sitede yayınlanmaz (alt çizgiyle başlayan klasörleri GitHub Pages
 | 22 Ara 2026 | bir-kez-gelip-bir-daha-gelmeyen-musteri | Bir kez gelip bir daha gelmeyen müşteri nasıl geri gelir? | Müşteri tek seferlik kalıyor | eski müşteriyi geri kazanmak | yazıldı |
 | 25 Ara 2026 | yilbasinda-hediye-ceki-satmak-mantikli-mi | Yılbaşında hediye çeki satmak mantıklı mı? | Sezonu kaçırma korkusu | güzellik salonu hediye çeki | yazıldı |
 | 29 Ara 2026 | guzellik-salonu-paket-fiyati-nasil-belirlenir | Paket fiyatı nasıl belirlenir, zarar etmeden? | Paketin kârı belirsiz | güzellik salonu paket fiyatı | yazıldı |
-| 1 Oca 2027 | ocak-ayinda-salonlar-neden-bosalir | Ocak ayında salonlar neden boşalır, bu yıl ne farklı yapılır? | Sezon sonrası durgunluk | ocak ayı salon kampanyası | sırada |
+| 1 Oca 2027 | ocak-ayinda-salonlar-neden-bosalir | Ocak ayında salonlar neden boşalır, bu yıl ne farklı yapılır? | Sezon sonrası durgunluk | ocak ayı salon kampanyası | yazıldı |
 | 5 Oca 2027 | randevuya-gelmeyen-musteri-kapora | Randevuya gelmeyen müşteri: kapora almalı mıyım? | Boş kalan saatler | randevuya gelmeyen müşteri kapora | sırada |
 | 8 Oca 2027 | dusunecegim-diyen-musteriye-ne-yazilir | "Düşüneceğim" diyen müşteriye ne yazılır? | Kararsız müşteri kayboluyor | müşteri takip mesajı örneği | sırada |
 | 12 Oca 2027 | salon-instagram-biyografisine-ne-yazilir | Salonun Instagram biyografisine ne yazılmalı? | Profil ne yaptığımızı anlatmıyor | instagram biyografi güzellik salonu | sırada |
